@@ -1,0 +1,10 @@
+node_modules/
+runs/
+.env
+.auth/
+
+.env.*
+!.env.example
+tmp/
+output/
+.DS_Store

@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/sugarcrm-developers/ai-for-sugar-devs",
+  "commit": "32c76772e41c1a2d2ccb2a0398b918e97371dd31",
+  "directories": ["skills", "reference", "templates", "prompts"],
+  "license": "MIT",
+  "note": "Copia sin modificaciones. Las reglas locales de aprobación y formato prevalecen sobre los prompts upstream."
+}

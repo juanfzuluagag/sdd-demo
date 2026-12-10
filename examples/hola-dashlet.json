@@ -1,0 +1,15 @@
+{
+  "objective": "Crear para SugarCRM 26.2.1 un dashlet Sidecar llamado Hola con el agente, disponible para los dashboards de Inicio (Home), cuyo cuerpo muestre exactamente Hola con el agente. Generar un MLP instalable bajo custom/ con metadata de dashlet, controlador con plugin Dashlet, template Handlebars y etiquetas es_ES/en_us. No crear un módulo nuevo ni sobrescribir vistas existentes. Usar las skills sugar-ui-customization, sugar-application-language y sugar-package-build. Tras aprobar el plan y el ZIP/destino, instalar vía API. Antes de validar el dashlet, ejecutar específicamente Quick Repair and Rebuild (Reparación rápida y reconstrucción) desde #bwc/index.php?module=Administration&action=repair, esperar su finalización y capturar evidencia. No ejecutar otras reparaciones ni SQL sugerido de cambios de esquema: este paquete no modifica base de datos. Después abrir #Home, crear un dashboard personal de prueba llamado SDD - Hola con el agente si no existe, agregar el dashlet, guardar y verificar que el texto exacto permanece al reabrir el dashboard. Conservar ese dashboard para revisión humana; no modificar dashboards de otros usuarios ni registros comerciales. Grabar videos de la reparación y de la validación funcional. El primer check del plan debe ser la reparación; no continuar si queda bloqueada o falla. Mantener las aprobaciones humanas del flujo.",
+  "tasks": [
+    {
+      "id": "T1",
+      "description": "Preparar e instalar el dashlet y ejecutar Quick Repair and Rebuild después de la instalación",
+      "acceptance": ["AC-01: después de la instalación del MLP, Quick Repair and Rebuild finaliza y se registra su resultado visible y video"]
+    },
+    {
+      "id": "T2",
+      "description": "Verificar y conservar un dashboard personal con el dashlet instalado",
+      "acceptance": ["AC-02: se puede agregar el dashlet al dashboard personal SDD - Hola con el agente; al guardar y reabrir, el cuerpo muestra exactamente Hola con el agente y se registra video"]
+    }
+  ]
+}
